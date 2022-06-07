@@ -1,0 +1,21 @@
+###
+POST http://localhost:3000/user/register HTTP/1.1
+content-Type: application/json
+
+{
+  "email": "admin@mail.com",
+  "password": "admin"
+}
+
+###
+POST http://localhost:3000/user/login HTTP/1.1
+content-Type: application/json
+
+{
+  "email": "admin@mail.com",
+  "password": "admin"
+}
+
+###
+GET http://localhost:3000/user/session HTTP/1.1
+Authorization: Bearer <token>
